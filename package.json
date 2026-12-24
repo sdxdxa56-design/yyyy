@@ -1,0 +1,10 @@
+{
+  "name": "yyyy",
+  "version": "1.0.0",
+  "description": "Android Cell project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
